@@ -10,7 +10,7 @@ I turn raw operational and financial data into executive-ready Power BI dashboar
 * **Data & Automation:** SQL, Python (pandas), Data Cleaning & ETL Automation
 
 ### 📊 Featured Projects
-*(We will add your project links right here in Step 2)*
+* **[Executive Sales & Profitability Dashboard (Power BI)](https://github.com/MustafaHanafy-Analytics/Executive-Sales-PowerBI-Dashboard)** — Single-screen 1080p executive dashboard built on a Star Schema with DAX time-intelligence (`YoY Growth %`), gross margin analysis, and regional/product breakdowns.
 
 ### 📫 Connect With Me
 * **LinkedIn:** [linkedin.com/in/mustafa-hanafy-analytics](https://www.linkedin.com/in/mustafa-hanafy-analytics)
