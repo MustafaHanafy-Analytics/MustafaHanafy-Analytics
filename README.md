@@ -1,5 +1,20 @@
-## Hi there 👋
+# Hi, I'm Mustafa Hanafy 👋
 
+**BI & Financial Data Analyst | Power BI • SQL • Financial Modeling (FMVA® & BIDA®)**
+
+I turn raw operational and financial data into executive-ready Power BI dashboards, automated reporting workflows, and decision-focused financial models.
+
+### 🛠 Core Technical Stack
+* **Business Intelligence:** Power BI (Star Schema Data Modeling, DAX, Power Query / M, Custom SVG UI Design)
+* **Financial Modeling & Excel:** 3-Statement Models, Budgeting & Forecasting, Variance Analysis, Power Pivot, Advanced Formulas
+* **Data & Automation:** SQL, Python (pandas), Data Cleaning & ETL Automation
+
+### 📊 Featured Projects
+*(We will add your project links right here in Step 2)*
+
+### 📫 Connect With Me
+* **LinkedIn:** [linkedin.com/in/mustafa-hanafy-analytics](https://www.linkedin.com/in/mustafa-hanafy-analytics)
+* **Email:** mustafahanafy29@gmail.com
 <!--
 **MustafaHanafy-Analytics/MustafaHanafy-Analytics** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
